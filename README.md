@@ -81,6 +81,11 @@ ffmpeg -v error -i renders/Metamorph_4K120_PCM24.mov -map 0:a:0 -c:a pcm_s24le -
 
 ## 封面 · Cover
 
-在项目根目录运行 `bash tools/cover.sh`。脚本按 120 fps 的第 12,318 帧（从 0 起算，1:42.650）直接绘制 3840 × 2160 的海浪，在 `renders/` 输出带标题和无字两张 PNG。生成的字标单独存放在 [artwork/metamorph.png](artwork/metamorph.png)，由图像生成工具制作。标题层只用于封面。
+在项目根目录运行 `bash tools/cover.sh`，按 120 fps 的第 16,602 帧（从 0 起算，2:18.350）绘制银杏。封面上的深蓝字标带米白细描边和青色投影。由图像生成工具制作的[字标](artwork/metamorph.png)单独保存，正片始终无字。
 
-Run `bash tools/cover.sh` to draw the 4K still at 1:42.650 with and without the title. The generated wordmark is a separate layer used only in the cover render.
+Run `bash tools/cover.sh` to draw the ginkgo shot at 2:18.350 with and without the title. The generated wordmark is a separate layer. The slight cyan shadow and ivory outline use the same palette as the film.
+
+| 输出文件 · File | 内容 · Contents |
+| --- | --- |
+| `renders/Metamorph_Ginkgo_Cover_4K.png` | 3840 × 2160 · 带标题的银杏封面 · Cover |
+| `renders/Metamorph_Ginkgo_Still_4K.png` | 3840 × 2160 · 无字原帧 · Clean still |
