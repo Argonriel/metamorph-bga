@@ -1,0 +1,29 @@
+# Local renderer output and build cache
+/work/
+/renders/
+/build/
+/out/
+__pycache__/
+*.py[cod]
+*.o
+*.dSYM/
+.venv/
+
+# Keep original music, temporary PCM and rendered films local
+*.[fF][lL][aA][cC]
+*.[wW][aA][vV]
+*.[mM][pP]3
+*.[mM]4[aA]
+*.aac
+*.aiff
+*.s24
+*.pcm
+*.[mM][oO][vV]
+*.[mM][pP]4
+*.mkv
+
+# Machine-local configuration
+.DS_Store
+Thumbs.db
+.env
+.env.*
