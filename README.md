@@ -1,6 +1,6 @@
 # Metamorph
 
-[![Metamorph · 全曲动画封面 · Cover art](docs/cover.jpg)](docs/cover.jpg)
+[![Metamorph · 游鱼与海浪 · Fish above the tide](docs/fish-tide.png)](docs/fish-tide.png)
 
 一颗红日落进湖里，穿过气泡、漩涡与鱼群。片尾，22 颗水滴升上夜空，再随钢琴声一颗颗落回湖里。
 
@@ -79,7 +79,11 @@ ffmpeg -v error -i renders/Metamorph_4K120_PCM24.mov -map 0:a:0 -c:a pcm_s24le -
 | [render.py](render.py) · [build.sh](build.sh) | 编译、绘制与封装 · Build, rendering and muxing |
 | [docs/production.md](docs/production.md) | 中文制作笔记、分镜时间表与镜头选择 · Production notes and scene guide in Chinese |
 
-## 封面 · Cover
+## 封面 · Cover art
+
+[游鱼与海浪 · Fish and tide](docs/fish-tide.png)　3840 × 4320 PNG · 01:31.117 + 01:49.500
+
+### [银杏 · Ginkgo](docs/cover.jpg)
 
 在项目根目录运行 `bash tools/cover.sh`，按 120 fps 的第 16,602 帧（从 0 起算，2:18.350）绘制银杏。封面上的深蓝字标带米白细描边和青色投影。由图像生成工具制作的[字标](artwork/metamorph.png)单独保存，正片始终无字。
 
